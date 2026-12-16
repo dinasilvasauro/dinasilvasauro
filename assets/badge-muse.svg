@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 32" width="92" height="32" role="img" aria-labelledby="t">
+<title id="t">Muse</title>
+<rect x="1" y="1" width="90" height="30" rx="15" fill="#1b1026" stroke="#ff3f9d" stroke-width="2"/>
+<g transform="translate(13 7)" fill="none" stroke="#ff3f9d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7V11M5.5 4V14M9 1V17M12.5 4V14M16 7V11"/></g>
+<text x="39" y="20.6" font-family="sans-serif" font-weight="700" font-size="13" fill="#ffffff" textLength="38" lengthAdjust="spacingAndGlyphs">Muse</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 40" width="144" height="40" role="img" aria-labelledby="t">
+<title id="t">View code</title>
+<rect x="1.5" y="1.5" width="141" height="37" rx="18.5" fill="#1b1026" stroke="#ff3f9d" stroke-width="2.5"/>
+<path d="M25 14L19 20L25 26M31 14L37 20L31 26" fill="none" stroke="#ff8ac4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="25.4" font-family="sans-serif" font-weight="700" font-size="15" fill="#ffffff" textLength="78" lengthAdjust="spacingAndGlyphs">View code</text>
+</svg>

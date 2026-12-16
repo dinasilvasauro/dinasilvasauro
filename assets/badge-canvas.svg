@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 32" width="104" height="32" role="img" aria-labelledby="t">
+<title id="t">Canvas</title>
+<rect x="1" y="1" width="102" height="30" rx="15" fill="#1b1026" stroke="#25d9c0" stroke-width="2"/>
+<g transform="translate(13 7)" fill="none" stroke="#25d9c0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="16" height="14" rx="2"/><path d="M2 14L7 8L11 12L13 10L17 14"/><circle cx="12.5" cy="6" r="1"/></g>
+<text x="39" y="20.6" font-family="sans-serif" font-weight="700" font-size="13" fill="#ffffff" textLength="50" lengthAdjust="spacingAndGlyphs">Canvas</text>
+</svg>
