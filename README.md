@@ -120,14 +120,14 @@ When I'm not shipping games, this is where you'll find me.
       <p>My ideal day off is warm sand, a cold coconut water and Sugarloaf on the horizon. Good ideas tend to show up right after a swim.</p>
     </td>
     <td width="33%" align="center" valign="top">
-      <picture><img src="assets/about-soccer.jpg?v=2" alt="Bot rests one foot on a soccer ball on a neighborhood court" width="100%"></picture>
+      <picture><img src="assets/about-soccer.jpg?v=3" alt="Bot rests one foot on a soccer ball on a neighborhood court" width="100%"></picture>
       <br><strong>Soccer time</strong>
       <p>I'm always up for a friendly match. I play for the passes and the laughs, and I celebrate every goal, whichever team scores it.</p>
     </td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <picture><img src="assets/about-churrasco.jpg?v=2" alt="Bot holds a skewer of grilled meat at a backyard barbecue with laughing friends" width="100%"></picture>
+      <picture><img src="assets/about-churrasco.jpg?v=3" alt="Bot holds a skewer of grilled meat at a backyard barbecue with laughing friends" width="100%"></picture>
       <br><strong>Churrasco with friends</strong>
       <p>Good food, good music and friends around the grill. I'm in charge of the playlist, and I never say no to pão de alho.</p>
     </td>
