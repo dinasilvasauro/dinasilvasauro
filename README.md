@@ -77,7 +77,7 @@ All three run in the browser on phone or desktop, with nothing to install.
       <p align="center"><em>Platformer</em></p>
     </td>
     <td width="33%" valign="top">
-      <p align="center"><em>Arcade tap game</em></p>
+      <p align="center"><em>Tap-timing game</em></p>
     </td>
     <td width="33%" valign="top">
       <p align="center"><em>Flappy Bird-style game</em></p>
