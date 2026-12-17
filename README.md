@@ -55,13 +55,13 @@ All three run in the browser on phone or desktop, with nothing to install.
   </colgroup>
   <tr>
     <td width="33%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/bot-no-baile.svg" alt="Bot no Baile: Bot jumps a pink skateboard over Rio favela rooftops at sunset" width="100%"></a>
+      <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/bot-no-baile.svg" alt="Bot no Baile: Bot jumps a pink skateboard over Rio favela rooftops at sunset" width="1200"></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/last-call-tap.svg" alt="Last Call Tap: the view from behind a neon-lit bar, with foamy mugs, a beer tap and a cheering crowd" width="100%"></a>
+      <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/last-call-tap.svg" alt="Last Call Tap: the view from behind a neon-lit bar, with foamy mugs, a beer tap and a cheering crowd" width="1200"></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/flappy-fly.png" alt="Flappy Fly: a cute housefly with fast translucent wings flies through a day-to-night sky, past pipes, honey coins and power-ups" width="100%"></a>
+      <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/flappy-fly.png" alt="Flappy Fly: a cute housefly with fast translucent wings flies through a day-to-night sky, past pipes, honey coins and power-ups" width="1200"></a>
     </td>
   </tr>
   <tr>
