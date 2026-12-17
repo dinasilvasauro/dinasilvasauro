@@ -13,9 +13,10 @@ jobs:
           set -e
           ls -l assets
           file assets/media-generation-wide-16-9-game-banner-artwork-0-db9cae62-edda-43d3-a4ac-ca1271131a7d.webp
-          magick assets/media-generation-wide-16-9-game-banner-artwork-0-db9cae62-edda-43d3-a4ac-ca1271131a7d.webp -resize 1200x675! assets/flappy-fly.png || python3 -c "from PIL import Image; im = Image.open('assets/media-generation-wide-16-9-game-banner-artwork-0-db9cae62-edda-43d3-a4ac-ca1271131a7d.webp').convert('RGB'); im = im.resize((1200, 675)); im.save('assets/flappy-fly.png')"
-          identify assets/flappy-fly.png || file assets/flappy-fly.png
+          python3 -m pip install --quiet pillow
+          python3 -c "from PIL import Image; im = Image.open('assets/media-generation-wide-16-9-game-banner-artwork-0-db9cae62-edda-43d3-a4ac-ca1271131a7d.webp').convert('RGB'); im = im.resize((1200, 675)); im.save('assets/flappy-fly.png')"
           file assets/flappy-fly.png
+          python3 -c "from PIL import Image; print(Image.open('assets/flappy-fly.png').size)"
       - name: Commit PNG and remove source and old SVG
         run: |
           git config user.name "github-actions[bot]"
