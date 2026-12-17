@@ -94,7 +94,7 @@ All three run in the browser on phone or desktop, with nothing to install.
       <p>You're behind the bar and the glasses keep sliding. Tap when a beer lines up, and leave everything else alone.</p>
     </td>
     <td width="33%" valign="top">
-      <p>A Flappy Bird-style mobile game starring a cute housefly with fast, translucent wings. Fly through a day-to-night cycle, collect honey coins, grab shield and slow-time power-ups, and earn medals. Built by Claude Code through voice direction and published on GitHub Pages.</p>
+      <p>A Flappy Bird-style mobile game starring a cute housefly with fast, translucent wings. <br>Fly through a day-to-night cycle, collect honey coins, grab shield and slow-time power-ups, and earn medals. <br>Built by Claude Code through voice direction and published on GitHub Pages.</p>
     </td>
   </tr>
   <tr>
