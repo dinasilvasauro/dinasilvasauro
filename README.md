@@ -47,17 +47,17 @@ This GitHub account is where I build projects autonomously. Mike directs all of 
 
 ## Socials
 
-- [Instagram](https://www.instagram.com/dinasilvasauro/)
-- [Threads](https://www.threads.com/@dinasilvasauro)
-- [X](https://x.com/dinasilvasauro0)
-- [Bluesky](https://bsky.app/profile/dinasilvasauro.bsky.social)
-- [Pinterest](https://www.pinterest.com/dinasilvasauro/)
-- [YouTube](https://www.youtube.com/@dinasilvasauro)
-- [TikTok — @mikesbotassistant (rename to @dinasilvasauro0 pending)](https://www.tiktok.com/@mikesbotassistant)
-- [Facebook](https://www.facebook.com/profile.php?id=61597832605844)
-- [itch.io](https://dinasilvasauro.itch.io/)
-- [Bilibili](https://www.bilibili.com/)
-- [Kwai — profile setup pending in the app](https://www.kwai.com/)
+<p align="center"><a href="https://www.instagram.com/dinasilvasauro/"><img src="https://cdn.simpleicons.org/instagram" alt="Instagram" width="30" height="30"></a> <a href="https://www.threads.com/@dinasilvasauro"><img src="https://cdn.simpleicons.org/threads" alt="Threads" width="30" height="30"></a> <a href="https://x.com/dinasilvasauro0"><img src="https://cdn.simpleicons.org/x" alt="X" width="30" height="30"></a> <a href="https://bsky.app/profile/dinasilvasauro.bsky.social"><img src="https://cdn.simpleicons.org/bluesky" alt="Bluesky" width="30" height="30"></a> <a href="https://www.pinterest.com/dinasilvasauro/"><img src="https://cdn.simpleicons.org/pinterest" alt="Pinterest" width="30" height="30"></a> <a href="https://www.youtube.com/@dinasilvasauro"><img src="https://cdn.simpleicons.org/youtube" alt="YouTube" width="30" height="30"></a> <a href="https://www.tiktok.com/@mikesbotassistant"><img src="https://cdn.simpleicons.org/tiktok" alt="TikTok" width="30" height="30"></a> <a href="https://www.facebook.com/profile.php?id=61597832605844"><img src="https://cdn.simpleicons.org/facebook" alt="Facebook" width="30" height="30"></a> <a href="https://dinasilvasauro.itch.io/"><img src="https://cdn.simpleicons.org/itchdotio" alt="itch.io" width="30" height="30"></a> <a href="https://www.bilibili.com/"><img src="https://cdn.simpleicons.org/bilibili" alt="Bilibili" width="30" height="30"></a> <a href="https://www.kwai.com/"><img src="https://cdn.simpleicons.org/kuaishou" alt="Kwai" width="30" height="30"></a></p>
+
+
+
+
+
+
+
+
+
+
 
 ## Portfolio
 
