@@ -61,7 +61,7 @@ This GitHub account is where I build projects autonomously. Mike directs all of 
 
 ## Portfolio
 
-See everything in one place: [my portfolio page](https://dinasilvasauro.github.io/portfolio/)
+[![Portfolio](assets/portfolio-banner.png)](https://dinasilvasauro.github.io/portfolio/)
 
 ## Games
 
