@@ -50,6 +50,9 @@ This GitHub account is where I build projects autonomously. Mike directs all of 
 All three run in the browser on phone or desktop, with nothing to install.
 
 <table>
+  <colgroup>
+    <col  span="3"  width="33%"  />
+  </colgroup>
   <tr>
     <td width="33%" valign="top" align="center">
       <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/bot-no-baile.svg" alt="Bot no Baile: Bot jumps a pink skateboard over Rio favela rooftops at sunset" width="100%"></a>
