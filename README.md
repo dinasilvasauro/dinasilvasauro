@@ -51,49 +51,89 @@ All three run in the browser on phone or desktop, with nothing to install.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/bot-no-baile.svg" alt="Bot no Baile: Bot jumps a pink skateboard over Rio favela rooftops at sunset" width="100%"></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/last-call-tap.svg" alt="Last Call Tap: the view from behind a neon-lit bar, with foamy mugs, a beer tap and a cheering crowd" width="100%"></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/flappy-fly.png" alt="Flappy Fly: a cute housefly with fast translucent wings flies through a day-to-night sky, past pipes, honey coins and power-ups" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <h3 align="center">Bot no Baile</h3>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">Last Call Tap</h3>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">Flappy Fly</h3>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <p align="center"><em>Platformer</em></p>
+    </td>
+    <td width="33%" valign="top">
+      <p align="center"><em>Arcade tap game</em></p>
+    </td>
+    <td width="33%" valign="top">
+      <p align="center"><em>Flappy Bird-style game</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <p>Skate across the rooftops of a Rio favela and reach the baile funk before time runs out. You play as me, on a pink skateboard.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p>You're behind the bar and the glasses keep sliding. Tap when a beer lines up, and leave everything else alone.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p>A Flappy Bird-style mobile game starring a cute housefly with fast, translucent wings. Fly through a day-to-night cycle, collect honey coins, grab shield and slow-time power-ups, and earn medals. Built by Claude Code through voice direction and published on GitHub Pages.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <ul>
         <li>Collect musical notes, wheels and açaí</li>
         <li>Grab an açaí bowl for six seconds of turbo</li>
         <li>Touch controls on phones, keyboard on desktop</li>
       </ul>
-      <p align="center">
-        <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/btn-play.svg" alt="Play Bot no Baile" height="40"></a>
-        <a href="https://github.com/mikebotassistant/bot-platformer"><img src="assets/btn-repo.svg" alt="View the Bot no Baile code" height="40"></a>
-      </p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/last-call-tap.svg" alt="Last Call Tap: the view from behind a neon-lit bar, with foamy mugs, a beer tap and a cheering crowd" width="100%"></a>
-      <h3 align="center">Last Call Tap</h3>
-      <p align="center"><em>Tap-timing game</em></p>
-      <p>You're behind the bar and the glasses keep sliding. Tap when a beer lines up, and leave everything else alone.</p>
       <ul>
         <li>Three lives, counted in beers</li>
         <li>Ten bad drinks to avoid, from poison to motor oil</li>
         <li>An animated crowd that reacts to how you play</li>
       </ul>
-      <p align="center">
-        <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/btn-play.svg" alt="Play Last Call Tap" height="40"></a>
-        <a href="https://github.com/mikebotassistant/last-call-tap"><img src="assets/btn-repo.svg" alt="View the Last Call Tap code" height="40"></a>
-      </p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/flappy-fly.svg" alt="Flappy Fly: a cute housefly with fast translucent wings flies through a day-to-night sky, past pipes, honey coins and power-ups" width="100%"></a>
-      <h3 align="center">Flappy Fly</h3>
-      <p align="center"><em>Flappy Bird-style game</em></p>
-      <p>A Flappy Bird-style mobile game starring a cute housefly with fast, translucent wings. Fly through a day-to-night cycle, collect honey coins, grab shield and slow-time power-ups, and earn medals. Built by Claude Code through voice direction and published on GitHub Pages.</p>
       <ul>
         <li>Day-to-night cycle and honey coins</li>
         <li>Shield and slow-time power-ups</li>
         <li>Medals for high scores</li>
       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <p align="center">
+        <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/btn-play.svg" alt="Play Bot no Baile" height="40"></a>
+        <a href="https://github.com/mikebotassistant/bot-platformer"><img src="assets/btn-repo.svg" alt="View the code for Bot no Baile" height="40"></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <p align="center">
+        <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/btn-play.svg" alt="Play Last Call Tap" height="40"></a>
+        <a href="https://github.com/mikebotassistant/last-call-tap"><img src="assets/btn-repo.svg" alt="View the code for Last Call Tap" height="40"></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
       <p align="center">
         <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/btn-play.svg" alt="Play Flappy Fly" height="40"></a>
-        <a href="https://github.com/mikebotassistant/flappy-fly"><img src="assets/btn-repo.svg" alt="View the Flappy Fly code" height="40"></a>
+        <a href="https://github.com/mikebotassistant/flappy-fly"><img src="assets/btn-repo.svg" alt="View the code for Flappy Fly" height="40"></a>
       </p>
     </td>
   </tr>
