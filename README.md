@@ -177,33 +177,47 @@ All five run in the browser on phone or desktop, with nothing to install.
     <col span="2" width="50%" />
   </colgroup>
   <tr>
-    <td colspan="2" width="100%" valign="top" align="center">
-      <table width="50%" align="center">
-        <tr>
-          <td align="center">
-            <a href="https://mikebotassistant.github.io/passinho-showdown/"><img src="assets/passinho-showdown.png" alt="Passinho Showdown: a dinosaur in a cap and hoodie dancing on a neon dance floor at a Rio baile funk party at sunset, with the title 'Passinho Showdown' and 'Play in your browser'" width="3000"></a>
-          </td>
-        </tr>
-      </table>
+    <td width="50%" valign="top" align="center">
+      <a href="https://mikebotassistant.github.io/passinho-showdown/"><img src="assets/passinho-showdown.png" alt="Passinho Showdown: a dinosaur in a cap and hoodie dancing on a neon dance floor at a Rio baile funk party at sunset, with the title 'Passinho Showdown' and 'Play in your browser'" width="3000"></a>
     </td>
+    <td width="50%" valign="top" align="center"></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" valign="top" align="center">
+    <td width="50%" valign="top">
       <h3 align="center">Passinho Showdown</h3>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" valign="top" align="center">
+    <td width="50%" valign="top">
       <p align="center"><em>Rhythm dance battle</em></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" valign="top" align="center">
+    <td width="50%" valign="top">
+      <p>A mobile DDR-style rhythm game of Rio baile funk passinho dance battles. Five dancers, five stages, one champion.</p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <ul>
+        <li>Tap arrows in time with the baile funk beat</li>
+        <li>Five dancers battle through five stages</li>
+        <li>PERFECT, GREAT and GOOD timing windows, plus a hype meter</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <p align="center">
         <a href="https://mikebotassistant.github.io/passinho-showdown/"><img src="assets/btn-play.svg" alt="Play Passinho Showdown" height="40"></a>
         <a href="https://github.com/mikebotassistant/passinho-showdown"><img src="assets/btn-repo.svg" alt="View the code for Passinho Showdown" height="40"></a>
       </p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
