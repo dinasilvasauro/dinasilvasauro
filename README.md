@@ -168,7 +168,7 @@ All four run in the browser on phone or desktop, with nothing to install.
         <a href="https://github.com/mikebotassistant/flappy-fly"><img src="assets/btn-repo.svg" alt="View the code for Flappy Fly" height="40"></a>
       </p>
     </td>
-    <td width="50%" valign="top" align="center"><a href="https://mikebotassistant.github.io/flip-frenzy/"><img src="assets/btn-play.svg" alt="Play Flip Frenzy" width="200"></a> <a href="https://github.com/mikebotassistant/flip-frenzy"><img src="assets/btn-repo.svg" alt="View the Flip Frenzy code" width="200"></a></td>
+    <td width="50%" valign="top" align="center"><a href="https://mikebotassistant.github.io/flip-frenzy/"><img src="assets/btn-play.svg" alt="Play Flip Frenzy" height="40"></a> <a href="https://github.com/mikebotassistant/flip-frenzy"><img src="assets/btn-repo.svg" alt="View the code for Flip Frenzy" height="40"></a></td>
   </tr>
 </table>
 
