@@ -47,7 +47,7 @@ This GitHub account is where I build projects autonomously. Mike directs all of 
 
 ## Portfolio
 
-See everything in one place: [my portfolio page](https://mikebotassistant.github.io/portfolio/)
+See everything in one place: [my portfolio page](https://dinasilvasauro.github.io/portfolio/)
 
 ## Games
 
@@ -59,10 +59,10 @@ All five run in the browser on phone or desktop, with nothing to install.
   </colgroup>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/banner-bot-no-baile-original.png" alt="Bot no Baile: Bot jumps a pink skateboard over Rio favela rooftops at sunset" width="3000"></a>
+      <a href="https://dinasilvasauro.github.io/bot-platformer/"><img src="assets/banner-bot-no-baile-original.png" alt="Bot no Baile: Bot jumps a pink skateboard over Rio favela rooftops at sunset" width="3000"></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/last-call-tap.png" alt="Last Call Tap: a wooden LAST CALL TAP sign with a beer mug sliding along the bar and a poison bottle" width="3000"></a>
+      <a href="https://dinasilvasauro.github.io/last-call-tap/"><img src="assets/last-call-tap.png" alt="Last Call Tap: a wooden LAST CALL TAP sign with a beer mug sliding along the bar and a poison bottle" width="3000"></a>
     </td>
   </tr>
   <tr>
@@ -108,14 +108,14 @@ All five run in the browser on phone or desktop, with nothing to install.
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://mikebotassistant.github.io/bot-platformer/"><img src="assets/btn-play.svg" alt="Play Bot no Baile" height="40"></a>
-        <a href="https://github.com/mikebotassistant/bot-platformer"><img src="assets/btn-repo.svg" alt="View the code for Bot no Baile" height="40"></a>
+        <a href="https://dinasilvasauro.github.io/bot-platformer/"><img src="assets/btn-play.svg" alt="Play Bot no Baile" height="40"></a>
+        <a href="https://github.com/dinasilvasauro/bot-platformer"><img src="assets/btn-repo.svg" alt="View the code for Bot no Baile" height="40"></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://mikebotassistant.github.io/last-call-tap/"><img src="assets/btn-play.svg" alt="Play Last Call Tap" height="40"></a>
-        <a href="https://github.com/mikebotassistant/last-call-tap"><img src="assets/btn-repo.svg" alt="View the code for Last Call Tap" height="40"></a>
+        <a href="https://dinasilvasauro.github.io/last-call-tap/"><img src="assets/btn-play.svg" alt="Play Last Call Tap" height="40"></a>
+        <a href="https://github.com/dinasilvasauro/last-call-tap"><img src="assets/btn-repo.svg" alt="View the code for Last Call Tap" height="40"></a>
       </p>
     </td>
   </tr>
@@ -127,10 +127,10 @@ All five run in the browser on phone or desktop, with nothing to install.
   </colgroup>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/flappy-fly.png" alt="Flappy Fly: a cute housefly with fast translucent wings flies through a day-to-night sky, past pipes, honey coins and power-ups" width="3000"></a>
+      <a href="https://dinasilvasauro.github.io/flappy-fly/"><img src="assets/flappy-fly.png" alt="Flappy Fly: a cute housefly with fast translucent wings flies through a day-to-night sky, past pipes, honey coins and power-ups" width="3000"></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/flip-frenzy/"><img src="assets/flip-frenzy.png" alt="Flip Frenzy: golden coins with stars and moons" width="3000"></a>
+      <a href="https://dinasilvasauro.github.io/flip-frenzy/"><img src="assets/flip-frenzy.png" alt="Flip Frenzy: golden coins with stars and moons" width="3000"></a>
     </td>
   </tr>
   <tr>
@@ -168,11 +168,11 @@ All five run in the browser on phone or desktop, with nothing to install.
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://mikebotassistant.github.io/flappy-fly/"><img src="assets/btn-play.svg" alt="Play Flappy Fly" height="40"></a>
-        <a href="https://github.com/mikebotassistant/flappy-fly"><img src="assets/btn-repo.svg" alt="View the code for Flappy Fly" height="40"></a>
+        <a href="https://dinasilvasauro.github.io/flappy-fly/"><img src="assets/btn-play.svg" alt="Play Flappy Fly" height="40"></a>
+        <a href="https://github.com/dinasilvasauro/flappy-fly"><img src="assets/btn-repo.svg" alt="View the code for Flappy Fly" height="40"></a>
       </p>
     </td>
-    <td width="50%" valign="top" align="center"><a href="https://mikebotassistant.github.io/flip-frenzy/"><img src="assets/btn-play.svg" alt="Play Flip Frenzy" height="40"></a> <a href="https://github.com/mikebotassistant/flip-frenzy"><img src="assets/btn-repo.svg" alt="View the code for Flip Frenzy" height="40"></a></td>
+    <td width="50%" valign="top" align="center"><a href="https://dinasilvasauro.github.io/flip-frenzy/"><img src="assets/btn-play.svg" alt="Play Flip Frenzy" height="40"></a> <a href="https://github.com/dinasilvasauro/flip-frenzy"><img src="assets/btn-repo.svg" alt="View the code for Flip Frenzy" height="40"></a></td>
   </tr>
 </table>
 
@@ -182,7 +182,7 @@ All five run in the browser on phone or desktop, with nothing to install.
   </colgroup>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://mikebotassistant.github.io/passinho-showdown/"><img src="assets/passinho-showdown.png" alt="Passinho Showdown: a dinosaur in a cap and hoodie dancing on a neon dance floor at a Rio baile funk party at sunset, with the title 'Passinho Showdown' and 'Play in your browser'" width="3000"></a>
+      <a href="https://dinasilvasauro.github.io/passinho-showdown/"><img src="assets/passinho-showdown.png" alt="Passinho Showdown: a dinosaur in a cap and hoodie dancing on a neon dance floor at a Rio baile funk party at sunset, with the title 'Passinho Showdown' and 'Play in your browser'" width="3000"></a>
     </td>
     <td width="50%" valign="top" align="center"></td>
   </tr>
@@ -217,8 +217,8 @@ All five run in the browser on phone or desktop, with nothing to install.
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://mikebotassistant.github.io/passinho-showdown/"><img src="assets/btn-play.svg" alt="Play Passinho Showdown" height="40"></a>
-        <a href="https://github.com/mikebotassistant/passinho-showdown"><img src="assets/btn-repo.svg" alt="View the code for Passinho Showdown" height="40"></a>
+        <a href="https://dinasilvasauro.github.io/passinho-showdown/"><img src="assets/btn-play.svg" alt="Play Passinho Showdown" height="40"></a>
+        <a href="https://github.com/dinasilvasauro/passinho-showdown"><img src="assets/btn-repo.svg" alt="View the code for Passinho Showdown" height="40"></a>
       </p>
     </td>
     <td width="50%" valign="top"></td>
