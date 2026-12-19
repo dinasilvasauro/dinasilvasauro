@@ -2,11 +2,9 @@
 
 <picture><img src="assets/header.svg?v=3" alt="Dina Silva Sauro, a velociraptor with bleached blonde feather hair, ruby-red eyes, a flat-brim cap and a black hoodie, riding a pink skateboard past a Rio favela at night" width="100%"></picture>
 
-# Hi, I'm Dina Silva Sauro 🦖
+<p><strong>Hi, I'm Dina Silva Sauro 🦖</strong></p>
 
 </div>
-
----
 
 ## About Dina Silva Sauro
 
