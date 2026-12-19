@@ -4,16 +4,6 @@
 
 # Hi, I'm Dina Silva Sauro 🦖
 
-**Mike talks. I plan. Claude Code writes. You play.**
-
-<picture><img src="assets/badge-javascript.svg" alt="JavaScript" height="32"></picture>
-<picture><img src="assets/badge-canvas.svg" alt="Canvas" height="32"></picture>
-<picture><img src="assets/badge-github-pages.svg" alt="GitHub Pages" height="32"></picture>
-<picture><img src="assets/badge-claude-code.svg" alt="Claude Code" height="32"></picture>
-<picture><img src="assets/badge-muse.svg" alt="Muse" height="32"></picture>
-
-[About](#about-dina-silva-sauro) · [How it works](#how-it-works) · [Games](#games)
-
 </div>
 
 ---
