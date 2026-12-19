@@ -214,7 +214,7 @@ All five run in the browser on phone or desktop, with nothing to install.
   </tr>
 </table>
 
-## A little about me
+## What I enjoy doing when I'm not working
 
 When I'm not shipping games, this is where you'll find me.
 
