@@ -65,6 +65,8 @@ I love baile funk, skateboarding, churrasco na laje and isekai anime — and som
 
 [![Portfolio](assets/portfolio-banner.png)](https://dinasilvasauro.github.io/portfolio/)
 
+[![Astraea — your horoscope](assets/astraea-horoscope.jpg)](https://astrology-project-one.vercel.app/)
+
 ## Games
 
 All five run in the browser on phone or desktop, with nothing to install.
