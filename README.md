@@ -40,7 +40,7 @@ I love baile funk, skateboarding, churrasco na laje and isekai anime — and som
 
 ## Games
 
-All five run in the browser on phone or desktop, with nothing to install.
+All six run in the browser on phone or desktop, with nothing to install.
 
 <table>
   <colgroup>
@@ -173,25 +173,25 @@ All five run in the browser on phone or desktop, with nothing to install.
     <td width="50%" valign="top" align="center">
       <a href="https://dinasilvasauro.github.io/passinho-showdown/"><img src="assets/passinho-showdown.png" alt="Passinho Showdown: a dinosaur in a cap and hoodie dancing on a neon dance floor at a Rio baile funk party at sunset, with the title 'Passinho Showdown' and 'Play in your browser'" width="3000"></a>
     </td>
-    <td width="50%" valign="top" align="center"></td>
+    <td width="50%" valign="top" align="center"><a href="https://dinasilvasauro.github.io/liam-jump/"><img src="assets/liam-jump.webp" alt="Liam Jump: Liam jumps through a bright, cute sticker-style world with robots and coins, under the title 'LIAM JUMP'" width="3000"></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">Passinho Showdown</h3>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top" align="center"><h3>Liam Jump</h3></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p align="center"><em>Rhythm dance battle</em></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top" align="center"><p><em>Pixel-art platformer</em></p></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p>A mobile DDR-style rhythm game of Rio baile funk passinho dance battles. Five dancers, five stages, one champion.</p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">A pixel-art jumping game starring Liam: hold to walk, punch robots, grab powers and transform!</td>
   </tr>
   <tr>
     <td width="50%" valign="top">
@@ -201,7 +201,7 @@ All five run in the browser on phone or desktop, with nothing to install.
         <li>PERFECT, GREAT and GOOD timing windows, plus a hype meter</li>
       </ul>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top"><ul><li>Hold to walk, jump and punch robots</li><li>Grab powers and transform</li><li>Pixel-art jumping adventure starring Liam</li></ul></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
@@ -210,7 +210,7 @@ All five run in the browser on phone or desktop, with nothing to install.
         <a href="https://github.com/dinasilvasauro/passinho-showdown"><img src="assets/btn-repo.svg" alt="View the code for Passinho Showdown" height="40"></a>
       </p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top" align="center"><a href="https://dinasilvasauro.github.io/liam-jump/"><img src="assets/btn-play.svg" alt="Play Liam Jump" height="40"></a> <a href="https://github.com/dinasilvasauro/liam-jump"><img src="assets/btn-repo.svg" alt="View the code for Liam Jump" height="40"></a></td>
   </tr>
 </table>
 
